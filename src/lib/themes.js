@@ -15,12 +15,12 @@ export const SKILL_TINT = {
 };
 
 export const SKILL_PHOTO = {
-  self: '/photos/skill-self.png',
-  purpose: '/photos/skill-purpose.png',
-  inclusion: '/photos/step-2.png',
-  paradox: '/photos/skill-paradox.png',
-  safety: '/photos/skill-safety.png',
-  human: '/photos/skill-human.png',
+  self: 'photos/skill-self.png',
+  purpose: 'photos/skill-purpose.png',
+  inclusion: 'photos/step-2.png',
+  paradox: 'photos/skill-paradox.png',
+  safety: 'photos/skill-safety.png',
+  human: 'photos/skill-human.png',
 };
 
 export const SKILL_PHOTO_ALT = {

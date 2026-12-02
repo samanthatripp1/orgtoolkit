@@ -28,7 +28,7 @@ export default function Coach({ D, st, set, results }) {
         <div className="stack" style={{ '--gap': '20px' }}>
           <div className="card card--lav stack" style={{ borderRadius: 30, padding: 32, '--gap': '18px' }}>
             <div style={{ width: 120, height: 120, borderRadius: '50%', overflow: 'hidden', background: '#fff' }}>
-              <Photo circle src="/photos/coach-samantha-2.jpg" alt={D.coach.name} />
+              <Photo circle src="photos/coach-samantha-2.jpg" alt={D.coach.name} />
             </div>
             <div>
               <h1 style={{ fontSize: 'clamp(32px,4vw,42px)', lineHeight: 1.08, fontWeight: 800, letterSpacing: '-0.02em', marginBottom: 8 }}>
