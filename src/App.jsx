@@ -1,10 +1,9 @@
-import { useEffect, useMemo } from 'react';
+import { useMemo } from 'react';
 import D from './data/content.json';
 import { buildPlan, buildResults, genAnswers } from './lib/scoring';
 import { useToolkit } from './lib/useToolkit';
 import Header from './components/Header';
 import Footer from './components/Footer';
-import Presentation from './components/Presentation';
 import Overview from './pages/Overview';
 import Assessment from './pages/Assessment';
 import Results from './pages/Results';
@@ -46,38 +45,6 @@ export default function App() {
   };
   const actions = { openTheme, openCoach, startSelf };
 
-  // Present mode: each step can point at a page, or be a full-screen card.
-  const presentGo = (i) => {
-    const P = D.present || [];
-    if (!P.length) return;
-    if (i < 0) i = 0;
-    if (i >= P.length) return set({ presenting: false, example: false });
-    const v = (P[i].view || '').trim();
-    const base = { presenting: true, pStep: i };
-    if (v.startsWith('theme:')) go('theme', { ...base, themeId: v.slice(6), tab: 'solo', example: true });
-    else if (v === 'assess') go('assess', { ...base, mode: null, memberDone: false });
-    else if (v === 'results' || v === 'themes') go(v, { ...base, example: true });
-    else if (v) go(v, base);
-    else set(base);
-  };
-
-  useEffect(() => {
-    if (!st.presenting) return undefined;
-    const onKey = (e) => {
-      const tag = e.target && e.target.tagName;
-      if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT') return;
-      if (e.key === 'ArrowRight' || e.key === 'PageDown' || e.key === ' ') {
-        e.preventDefault();
-        presentGo(st.pStep + 1);
-      } else if (e.key === 'ArrowLeft' || e.key === 'PageUp') {
-        e.preventDefault();
-        presentGo(st.pStep - 1);
-      } else if (e.key === 'Escape') set({ presenting: false, example: false });
-    };
-    window.addEventListener('keydown', onKey);
-    return () => window.removeEventListener('keydown', onKey);
-  });
-
   const pages = {
     home: Overview,
     assess: Assessment,
@@ -92,11 +59,10 @@ export default function App() {
   const Page = pages[st.view] || Overview;
 
   return (
-    <div className={'app' + (st.presenting ? ' pres-on' : '')}>
-      <Header view={st.view} go={go} onPresent={() => presentGo(0)} onCoach={() => go('coach', { coachSent: false })} />
+    <div className="app">
+      <Header view={st.view} go={go} onCoach={() => go('coach', { coachSent: false })} />
       <Page {...ctx} actions={actions} />
-      {st.presenting && <Presentation steps={D.present || []} index={st.pStep} onGo={presentGo} onExit={() => set({ presenting: false, example: false })} />}
-      <Footer onRefs={() => go('refs')} onPresent={() => presentGo(0)} />
+      <Footer onRefs={() => go('refs')} />
     </div>
   );
 }

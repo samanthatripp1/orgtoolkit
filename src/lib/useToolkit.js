@@ -57,9 +57,6 @@ export function useToolkit() {
     cTimes: [],
     cNote: '',
     focusMissing: false,
-    // presentation
-    presenting: false,
-    pStep: 0,
   }));
 
   const set = useCallback((patch) => setSt((s) => ({ ...s, ...(typeof patch === 'function' ? patch(s) : patch) })), []);

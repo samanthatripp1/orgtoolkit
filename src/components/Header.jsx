@@ -10,7 +10,7 @@ const NAV = [
   ['References', 'refs'],
 ];
 
-export default function Header({ view, go, onPresent, onCoach }) {
+export default function Header({ view, go, onCoach }) {
   return (
     <header className="site-header">
       <div className="site-header__inner">
@@ -34,7 +34,6 @@ export default function Header({ view, go, onPresent, onCoach }) {
               </button>
             );
           })}
-          <Button variant="dark" size="sm" onClick={onPresent}>Present</Button>
           <Button size="sm" onClick={onCoach}>Book a coach</Button>
         </nav>
       </div>

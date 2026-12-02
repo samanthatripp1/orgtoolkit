@@ -10,7 +10,6 @@ A leadership self-assessment and 6-month growth plan, prepared by IO & Co. for L
 - **Grow skills**: one skill a month for six months, each with reflections, practices, team rituals, 1:1 questions, a learning library and coaching
 - **Org health**: anonymized cohort results by assessment round
 - **Coach**, **Meet the team**, **References**
-- **Present**: a step-by-step walkthrough (arrow keys to move, Esc to exit)
 
 Progress (answers, journal, check-offs, library, coaching requests) is saved in the browser's localStorage on this device.
 
