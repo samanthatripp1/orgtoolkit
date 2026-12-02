@@ -1,0 +1,1614 @@
+{
+ "client": {
+  "name": "Larkspur",
+  "sub": "Provisions",
+  "about": "Consumer goods & specialty grocery · 38,000 people · 14 countries"
+ },
+ "firm": {
+  "name": "IO & Co."
+ },
+ "coach": {
+  "name": "Samantha Tripp",
+  "title": "Consultant & Leadership Coach, IO & Co."
+ },
+ "scaleLabels": [
+  "Strongly disagree",
+  "Disagree",
+  "Neutral",
+  "Agree",
+  "Strongly agree"
+ ],
+ "themes": [
+  {
+   "id": "self",
+   "num": "01",
+   "name": "Self-Connection",
+   "short": "Knowing, accepting and acting in line with who you are.",
+   "scale": "Self-Connection Scale (Klussman et al., 2022)",
+   "intro": "How aware you are of yourself, how you accept what you find, and how closely your actions follow it.",
+   "items": [
+    {
+     "id": "s1",
+     "dim": "Awareness",
+     "s": "I have a deep understanding of myself.",
+     "t": "My leader has a deep understanding of themselves."
+    },
+    {
+     "id": "s2",
+     "dim": "Awareness",
+     "s": "It is easy for me to identify and understand how I am feeling in any given moment.",
+     "t": "My leader can identify and understand how they are feeling in the moment."
+    },
+    {
+     "id": "s3",
+     "dim": "Awareness",
+     "s": "I know myself well.",
+     "t": "My leader knows themselves well."
+    },
+    {
+     "id": "s4",
+     "dim": "Awareness",
+     "s": "I am often surprised by how little I understand myself.",
+     "t": "My leader often seems surprised by their own reactions.",
+     "rev": true
+    },
+    {
+     "id": "s5",
+     "dim": "Acceptance",
+     "s": "I try not to judge myself.",
+     "t": "My leader is not overly harsh on themselves."
+    },
+    {
+     "id": "s6",
+     "dim": "Acceptance",
+     "s": "When I find out things about myself that I don't necessarily like, I try to accept those things.",
+     "t": "My leader accepts things about themselves they don't necessarily like."
+    },
+    {
+     "id": "s7",
+     "dim": "Acceptance",
+     "s": "Even when I don't like a feeling or belief that I have, I try to accept it as a part of myself.",
+     "t": "My leader accepts difficult feelings rather than hiding them."
+    },
+    {
+     "id": "s8",
+     "dim": "Acceptance",
+     "s": "I can easily forgive myself for mistakes I have made.",
+     "t": "My leader forgives themselves for mistakes and moves forward."
+    },
+    {
+     "id": "s9",
+     "dim": "Alignment",
+     "s": "I find small ways to ensure that my life truly reflects the things that are important to me.",
+     "t": "My leader's everyday choices reflect what is important to them."
+    },
+    {
+     "id": "s10",
+     "dim": "Alignment",
+     "s": "I spend time making sure that I am acting in a way that is a reflection of my true self.",
+     "t": "My leader acts in a way that reflects who they truly are."
+    },
+    {
+     "id": "s11",
+     "dim": "Alignment",
+     "s": "I try to make sure that my actions are consistent with my values.",
+     "t": "My leader's actions are consistent with their values."
+    },
+    {
+     "id": "s12",
+     "dim": "Alignment",
+     "s": "I try to make sure that my relationships with other people reflect my values.",
+     "t": "My leader's relationships with others reflect their values."
+    }
+   ],
+   "stat": {
+    "big": "30%",
+    "text": "of reflective leaders believe their organizations can adapt quickly to change, versus 17% of non-reflective leaders.",
+    "src": "McKinsey, The State of Organizations 2026"
+   },
+   "reflect": [
+    "When did you last feel fully like yourself at work? What was present in that moment?",
+    "What situation reliably pulls you into a reactive pattern? What do you notice in your body just before it happens?",
+    "Which part of yourself do you keep hidden at work, and what would it cost or give you to let it show?"
+   ],
+   "practice": [
+    {
+     "title": "Three-breath check-in",
+     "desc": "Before each meeting today, take three slow breaths and name one feeling to yourself. No fixing, just noticing.",
+     "time": "2 min · daily"
+    },
+    {
+     "title": "Reactive-to-creative log",
+     "desc": "At the end of the day, note one moment you reacted, what triggered it, and what a creative response would have looked like.",
+     "time": "5 min · daily for 2 weeks"
+    },
+    {
+     "title": "Values-in-action audit",
+     "desc": "Name your top three values. Review last week's calendar: where did your time line up with them, and where didn't it?",
+     "time": "20 min · once"
+    }
+   ],
+   "team": [
+    {
+     "title": "Weather-report check-in",
+     "desc": "Open team meetings with each person sharing their 'weather' in one word. The leader goes first and goes honest.",
+     "time": "5 min · every meeting"
+    },
+    {
+     "title": "Energy mapping",
+     "desc": "Each person maps which parts of their work give or drain energy, then shares one insight. Use it to rebalance work.",
+     "time": "45 min · quarterly"
+    }
+   ],
+   "oneone": [
+    "What has been taking up the most space in your head lately?",
+    "When do you feel most like yourself in your role?",
+    "What pulls you off-center at work, and how can I help?",
+    "What's one thing you'd like me to understand about how you work best?"
+   ],
+   "media": [
+    {
+     "type": "Reading",
+     "title": "The importance of awareness, acceptance, and alignment with the self",
+     "by": "Klussman, Curtin, Langer & Nichols, 2022",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8895697/"
+    },
+    {
+     "type": "Video",
+     "title": "The art of stillness",
+     "by": "Pico Iyer · TED",
+     "url": "https://www.ted.com/talks/pico_iyer_the_art_of_stillness"
+    },
+    {
+     "type": "Book",
+     "title": "Wherever You Go, There You Are",
+     "by": "Jon Kabat-Zinn",
+     "url": "https://bookshop.org/search?keywords=Wherever+You+Go%2C+There+You+Are+Jon+Kabat-Zinn"
+    },
+    {
+     "type": "Podcast",
+     "title": "Ten Percent Happier",
+     "by": "Dan Harris",
+     "url": "https://www.google.com/search?q=Ten+Percent+Happier+podcast"
+    }
+   ],
+   "coach": "Map your reactive triggers and build a personal reset routine.",
+   "what": "Self-connection has three parts: awareness of yourself, acceptance of what you find, and alignment between your inner experience and how you act. Inside-Out Leadership begins here: leaders who understand their own values, assumptions and impact on others are better able to lead others.",
+   "whatSrc": "Klussman et al., 2022; Bolman & Deal, 2021",
+   "why": "Leading others begins with leading yourself. Effective leaders reflect, understand their purpose, acknowledge their imperfections and build a higher level of self-awareness before they try to influence others. That awareness is also what lets leaders notice when they fall back into reactive patterns and shift to a more creative state of mind: you can't redirect a reaction you haven't noticed. By developing self-awareness and acting authentically, leaders build trust and lay the foundation for human-centric leadership.",
+   "whySrc": "McKinsey & Company, 2026, pp. 59–60; Bolman & Deal, 2021"
+  },
+  {
+   "id": "purpose",
+   "num": "02",
+   "name": "Purpose-Driven Leadership",
+   "short": "Leading from a clear, lived sense of why.",
+   "scale": "Adapted from Bailey et al. (2017) and Meynhardt et al. (2024)",
+   "intro": "How clearly you know your 'why' as a leader, and how much it guides your decisions and your team.",
+   "items": [
+    {
+     "id": "p1",
+     "dim": "Personal Purpose",
+     "s": "I can explain my purpose as a leader in a sentence or two.",
+     "t": "My leader can clearly explain what they stand for as a leader."
+    },
+    {
+     "id": "p2",
+     "dim": "Personal Purpose",
+     "s": "My sense of purpose guides the decisions I make.",
+     "t": "My leader's sense of purpose guides the decisions they make."
+    },
+    {
+     "id": "p3",
+     "dim": "Personal Purpose",
+     "s": "I help my team see how their work contributes to something meaningful.",
+     "t": "My leader helps us see how our work contributes to something meaningful."
+    },
+    {
+     "id": "p4",
+     "dim": "Vision",
+     "s": "I have a clear vision for where my team is going.",
+     "t": "My leader has a clear vision for where our team is going."
+    },
+    {
+     "id": "p5",
+     "dim": "Vision",
+     "s": "My team understands and is committed to our vision.",
+     "t": "I understand and am committed to our team's vision."
+    },
+    {
+     "id": "p6",
+     "dim": "Vision",
+     "s": "I share our vision in a way that brings out the best in people.",
+     "t": "My leader's vision brings out the best in me."
+    },
+    {
+     "id": "p7",
+     "dim": "Moral Core",
+     "s": "Acting with integrity is a central part of who I am as a leader.",
+     "t": "Acting with integrity is central to who my leader is."
+    },
+    {
+     "id": "p8",
+     "dim": "Moral Core",
+     "s": "I hold to my values, even when it costs me something.",
+     "t": "My leader holds to their values, even when it costs them something."
+    },
+    {
+     "id": "p9",
+     "dim": "Moral Core",
+     "s": "I would feel uncomfortable leading in a way that conflicts with my values.",
+     "t": "My leader avoids decisions that conflict with the values they express."
+    },
+    {
+     "id": "p10",
+     "dim": "Care for Stakeholders",
+     "s": "I consider how my decisions affect employees, customers and communities.",
+     "t": "My leader considers how decisions affect employees, customers and communities."
+    },
+    {
+     "id": "p11",
+     "dim": "Care for Stakeholders",
+     "s": "I weigh the long-term impact on people and the planet, not just short-term results.",
+     "t": "My leader weighs the long-term impact on people and the planet, not just short-term results."
+    },
+    {
+     "id": "p12",
+     "dim": "Care for Stakeholders",
+     "s": "I support causes beyond my formal role, such as community or sustainability efforts.",
+     "t": "My leader supports causes beyond their formal role, such as community or sustainability efforts."
+    }
+   ],
+   "stat": {
+    "big": "40%",
+    "text": "of leaders reflect on their purpose as leaders at least weekly; two-thirds do so at least monthly.",
+    "src": "McKinsey, The State of Organizations 2026"
+   },
+   "reflect": [
+    "Finish the sentence 'I lead because…' Write three versions and circle the truest one.",
+    "Recall a time you were at your best as a leader. What were you fighting for?",
+    "Which of your team's must-win battles feels most meaningful to you, and why?"
+   ],
+   "practice": [
+    {
+     "title": "Draft a purpose statement",
+     "desc": "Write your leadership purpose in two lines or less: a verb and the impact you want. Test it on someone who knows you well.",
+     "time": "30 min · once"
+    },
+    {
+     "title": "Friday why-review",
+     "desc": "Each Friday, ask: where did my week reflect my purpose, and where did it drift?",
+     "time": "10 min · weekly"
+    },
+    {
+     "title": "Purpose filter",
+     "desc": "Before your next significant decision, write one sentence on how each option serves your team's purpose.",
+     "time": "5 min · per decision"
+    }
+   ],
+   "team": [
+    {
+     "title": "Line of sight",
+     "desc": "Each person maps their work to Larkspur's purpose and to a real customer. Share and look for gaps.",
+     "time": "45 min · once"
+    },
+    {
+     "title": "Customer story opener",
+     "desc": "Open each monthly meeting with one real story of how the team's work reached a customer or community.",
+     "time": "10 min · monthly"
+    },
+    {
+     "title": "Team purpose canvas",
+     "desc": "Co-write a one-line team purpose. Revisit it at each quarterly planning session.",
+     "time": "60 min · quarterly"
+    }
+   ],
+   "oneone": [
+    "What part of your work feels most meaningful right now?",
+    "Where does your work feel disconnected from why we're here?",
+    "What would make next quarter feel worthwhile to you?",
+    "How can I help you do more of what matters to you?"
+   ],
+   "media": [
+    {
+     "type": "Reading",
+     "title": "From Purpose to Impact",
+     "by": "Nick Craig & Scott Snook · Harvard Business Review, 2014",
+     "url": "https://hbr.org/2014/05/from-purpose-to-impact"
+    },
+    {
+     "type": "Video",
+     "title": "How great leaders inspire action",
+     "by": "Simon Sinek · TED",
+     "url": "https://www.ted.com/talks/simon_sinek_how_great_leaders_inspire_action"
+    },
+    {
+     "type": "Book",
+     "title": "Man's Search for Meaning",
+     "by": "Viktor Frankl",
+     "url": "https://bookshop.org/search?keywords=Man%27s+Search+for+Meaning+Viktor+Frankl"
+    },
+    {
+     "type": "Podcast",
+     "title": "WorkLife",
+     "by": "Adam Grant · TED Audio",
+     "url": "https://www.ted.com/podcasts/worklife"
+    }
+   ],
+   "coach": "Share your leadership purpose statement with your coach.",
+   "what": "Purpose-driven leadership means knowing why you lead and letting that guide what you do. It rests on four things: a clear personal purpose, a vision for your team, a strong moral core, and care for everyone your decisions affect.",
+   "whatSrc": "Bailey et al., 2017; Meynhardt et al., 2024",
+   "why": "Leaders who reflect deeply on their purpose are better able to inspire meaningful change. They are more adaptable, more confident navigating uncertainty and better at aligning people around priorities, because their actions connect to a larger sense of purpose. The most effective leaders also recognize that getting things done means influencing the people around them, and that people are motivated by why they work and what they value in their work. Leaders grounded in their own purpose can connect organizational goals to the needs, experiences and motivations of people across cultures. Yet fewer than 20% of leaders have a strong sense of their own leadership purpose.",
+   "whySrc": "McKinsey & Company, 2026, pp. 59, 61–62; Thomas & Inkson, 2022; Meyer, 2014; Craig & Snook, 2014"
+  },
+  {
+   "id": "inclusion",
+   "num": "03",
+   "name": "Cultural Inclusion",
+   "short": "Belonging, authenticity and a climate where differences count.",
+   "scale": "Short form: Perceived Group Inclusion Scale (Jansen et al., 2014) + Climate for Inclusion (Nishii, 2013) · 7 items",
+   "intro": "Whether people feel they belong and can be themselves, and whether team practices are fair and draw on everyone's perspective.",
+   "items": [
+    {
+     "id": "c1",
+     "dim": "Belonging",
+     "s": "My team gives every member the feeling that they belong.",
+     "t": "This group gives me the feeling that I belong."
+    },
+    {
+     "id": "c2",
+     "dim": "Belonging",
+     "s": "My team treats every member as an insider.",
+     "t": "This group treats me as an insider."
+    },
+    {
+     "id": "c3",
+     "dim": "Authenticity",
+     "s": "My team allows each person to be who they are.",
+     "t": "This group allows me to be who I am."
+    },
+    {
+     "id": "c4",
+     "dim": "Authenticity",
+     "s": "My team encourages people to be authentic.",
+     "t": "This group encourages me to be authentic."
+    },
+    {
+     "id": "c5",
+     "dim": "Equitable practices",
+     "s": "The performance review process is fair in my team.",
+     "t": "The performance review process is fair in this team."
+    },
+    {
+     "id": "c6",
+     "dim": "Integration of differences",
+     "s": "In my team, people's differences are respected.",
+     "t": "In this team, people's differences are respected."
+    },
+    {
+     "id": "c7",
+     "dim": "Inclusion in decision making",
+     "s": "In my team, everyone's ideas for how to do things better are given serious consideration.",
+     "t": "In this team, everyone's ideas for how to do things better are given serious consideration."
+    }
+   ],
+   "stat": {
+    "big": "~50%",
+    "text": "of organizations that scaled back D&I efforts expect to bring them back to some extent within one to two years.",
+    "src": "McKinsey, The State of Organizations 2026"
+   },
+   "reflect": [
+    "Whose voice do you hear least in meetings? What might you be missing?",
+    "When have you felt like an outsider at work? What did someone do that helped, or what would have?",
+    "Where might your own background shape what you see as 'normal' or 'professional'?"
+   ],
+   "practice": [
+    {
+     "title": "Voice tracker",
+     "desc": "In your next three meetings, note who speaks and for how long. Next time, invite the quietest voices first.",
+     "time": "3 meetings"
+    },
+    {
+     "title": "Stretch-assignment equity check",
+     "desc": "List the last ten stretch assignments on your team. Who got them? Who didn't, and why?",
+     "time": "20 min · once"
+    },
+    {
+     "title": "Curious coffee",
+     "desc": "Spend 30 minutes with a colleague from a different country or function. Ask how their work norms differ from yours.",
+     "time": "30 min · monthly"
+    }
+   ],
+   "team": [
+    {
+     "title": "Write-first, round-robin decisions",
+     "desc": "For key decisions, everyone writes their view before discussion, then shares in turn. This reduces anchoring on senior voices.",
+     "time": "Any decision meeting"
+    },
+    {
+     "title": "Team norms across cultures",
+     "desc": "Each person shares how feedback, time and disagreement work where they're from. Agree on explicit team norms.",
+     "time": "60 min · once"
+    },
+    {
+     "title": "Rotate the facilitator",
+     "desc": "A different team member runs the weekly meeting each time, including setting the agenda.",
+     "time": "Weekly"
+    }
+   ],
+   "oneone": [
+    "Do you feel you can be yourself on this team? What gets in the way?",
+    "Are there decisions you'd like more say in?",
+    "Do opportunities here feel fairly shared?",
+    "What's one team norm that doesn't fit how you work?"
+   ],
+   "media": [
+    {
+     "type": "Reading",
+     "title": "Inclusion: Conceptualization and measurement",
+     "by": "Jansen, Otten, van der Zee & Jans · European Journal of Social Psychology, 2014",
+     "url": "https://scholar.google.com/scholar?q=%22Inclusion%3A+Conceptualization+and+measurement%22"
+    },
+    {
+     "type": "Reading",
+     "title": "The benefits of climate for inclusion for gender-diverse groups",
+     "by": "Lisa Nishii · Academy of Management Journal, 2013",
+     "url": "https://ecommons.cornell.edu/bitstream/1813/74947/1/Nishii6_The_benefits_of_climate.pdf"
+    },
+    {
+     "type": "Book",
+     "title": "The Culture Map",
+     "by": "Erin Meyer",
+     "url": "https://bookshop.org/search?keywords=The+Culture+Map+Erin+Meyer"
+    },
+    {
+     "type": "Video",
+     "title": "How to overcome our biases? Walk boldly toward them",
+     "by": "Vernā Myers · TED",
+     "url": "https://www.ted.com/talks/verna_myers_how_to_overcome_our_biases_walk_boldly_toward_them"
+    }
+   ],
+   "coach": "Build an inclusion plan for a team that spans several cultures and locations.",
+   "what": "Inclusion has been defined as two things at once,  belonging, or being accepted as a group member, and authenticity, or being free to be yourself in that group. You need both. Belonging that requires fitting in isn't inclusion.",
+   "whatSrc": "Jansen et al., 2014",
+   "why": "Inclusion also depends on the system around the team: fair practices, real integration of differences, and a voice in decisions. Where that climate exists, gender-diverse groups have less conflict. For a business like yours that has employees in 14 countries, this is the thing that makes diverse teams work.",
+   "whySrc": "Nishii, 2013; McKinsey, 2026"
+  },
+  {
+   "id": "paradox",
+   "num": "04",
+   "name": "Paradoxical Leadership",
+   "short": "Holding competing demands as both/and, not either/or.",
+   "scale": "Adapted from Zhang et al. (2015), as used in Chen et al. (2021)",
+   "intro": "How well you hold seemingly opposite leadership demands together instead of choosing one side.",
+   "items": [
+    {
+     "id": "x1",
+     "dim": "Uniformity & individualization",
+     "s": "I use a fair approach to treat all team members uniformly, but also treat them as individuals.",
+     "t": "My leader uses a fair approach to treat all team members uniformly, but also treats them as individuals."
+    },
+    {
+     "id": "x2",
+     "dim": "Self- & other-centeredness",
+     "s": "I am confident in my ideas and beliefs, but acknowledge that I can learn from others.",
+     "t": "My leader is confident in their ideas and beliefs, but acknowledges they can learn from others."
+    },
+    {
+     "id": "x3",
+     "dim": "Control & autonomy",
+     "s": "I maintain overall control but give team members appropriate autonomy.",
+     "t": "My leader maintains overall control but gives team members appropriate autonomy."
+    },
+    {
+     "id": "x4",
+     "dim": "Requirements & flexibility",
+     "s": "I have high requirements but allow team members to make mistakes.",
+     "t": "My leader has high requirements but allows team members to make mistakes."
+    },
+    {
+     "id": "x5",
+     "dim": "Distance & closeness",
+     "s": "I maintain position differences but uphold team members' dignity.",
+     "t": "My leader maintains position differences but upholds team members' dignity."
+    }
+   ],
+   "stat": {
+    "big": "5",
+    "text": "core tensions paradoxical leaders hold at once, rather than choosing between them.",
+    "src": "Chen et al., 2021"
+   },
+   "reflect": [
+    "Which tension do you face most? Which side do you default to?",
+    "Describe a recent either/or decision. What would a both/and answer have looked like?",
+    "Who do you know who holds tensions well? What do they actually do?"
+   ],
+   "practice": [
+    {
+     "title": "Both/and reframe",
+     "desc": "Rewrite one current dilemma as 'How might we ___ AND ___?' and list three options that honor both sides.",
+     "time": "15 min · weekly"
+    },
+    {
+     "title": "Tension dial",
+     "desc": "For each of the five tensions, mark where you sit today (1–10) and where your current situation needs you to be.",
+     "time": "15 min · monthly"
+    },
+    {
+     "title": "Hand off one decision",
+     "desc": "Give away a decision you'd normally keep, with clear guardrails. Debrief afterward.",
+     "time": "1 decision · this week"
+    }
+   ],
+   "team": [
+    {
+     "title": "Polarity map",
+     "desc": "Pick a live team tension (e.g. speed vs. quality). Map the upsides and downsides of each pole and the early warning signs of over-rotating.",
+     "time": "60 min · once"
+    },
+    {
+     "title": "Decision-rights sort",
+     "desc": "Sort recurring decisions into 'leader decides', 'team decides', and 'leader decides with input'. Revisit quarterly.",
+     "time": "45 min · quarterly"
+    }
+   ],
+   "oneone": [
+    "Where would you like more autonomy, and where more direction?",
+    "Do our standards feel clear and fair, and flexible enough?",
+    "Do I come across as too close or too distant as your leader?",
+    "What tension are you carrying that we could think through together?"
+   ],
+   "media": [
+    {
+     "type": "Reading",
+     "title": "Paradoxical leader behaviors in people management: Antecedents and consequences",
+     "by": "Zhang, Waldman, Han & Li · Academy of Management Journal, 2015",
+     "url": "https://asu.elsevierpure.com/en/publications/paradoxical-leader-behaviors-in-people-management-antecedents-and/"
+    },
+    {
+     "type": "Book",
+     "title": "Both/And Thinking",
+     "by": "Wendy Smith & Marianne Lewis",
+     "url": "https://bookshop.org/search?keywords=Both%2FAnd+Thinking+Wendy+Smith+%26+Marianne+Lewis"
+    },
+    {
+     "type": "Book",
+     "title": "Polarity Management",
+     "by": "Barry Johnson",
+     "url": "https://bookshop.org/search?keywords=Polarity+Management+Barry+Johnson"
+    }
+   ],
+   "coach": "Work through a live leadership dilemma using a both/and lens.",
+   "what": "Paradoxical leadership means using seemingly competing, yet connected, behaviors to meet the needs of the work and the needs of people at the same time. It covers five tensions: uniformity & individualization, self- & other-centeredness, control & autonomy, requirements & flexibility, and distance & closeness.",
+   "whatSrc": "Chen et al., 2021",
+   "why": "Today's leaders face many of these tensions at once: short-term delivery vs. long-term investment, hierarchy vs. empowered networks, strength with compassion, and confidence with vulnerability. The aim isn't balance as compromise. It's working both sides on purpose.",
+   "whySrc": "McKinsey, 2026",
+   "tensions": [
+    {
+     "name": "Uniformity & individualization",
+     "desc": "Hold everyone to the same standards and treat them fairly, and adapt to each person's strengths, needs and working style."
+    },
+    {
+     "name": "Self- & other-centeredness",
+     "desc": "Lead with conviction and keep your authority, and share the spotlight and put others' growth first."
+    },
+    {
+     "name": "Control & autonomy",
+     "desc": "Keep the final say on the big decisions, and give people real freedom over how they do their work."
+    },
+    {
+     "name": "Requirements & flexibility",
+     "desc": "Hold the line on standards, deadlines and quality, and flex on the how, the when and the exceptions."
+    },
+    {
+     "name": "Distance & closeness",
+     "desc": "Keep enough distance to make tough calls and hold people accountable, and stay warm, approachable and connected."
+    }
+   ]
+  },
+  {
+   "id": "safety",
+   "num": "05",
+   "name": "Psychological Safety & Trust",
+   "short": "A team where it's safe to speak up, take risks and fail forward.",
+   "scale": "Team Psychological Safety (Edmondson, 1999) · 7 items",
+   "intro": "Whether people on the team believe it's safe to take interpersonal risks like admitting mistakes, raising problems and trying new things.",
+   "items": [
+    {
+     "id": "ps1",
+     "dim": "",
+     "s": "If you make a mistake on this team, it is often held against you.",
+     "t": "If you make a mistake on this team, it is often held against you.",
+     "rev": true
+    },
+    {
+     "id": "ps2",
+     "dim": "",
+     "s": "Members of this team are able to bring up problems and tough issues.",
+     "t": "Members of this team are able to bring up problems and tough issues."
+    },
+    {
+     "id": "ps3",
+     "dim": "",
+     "s": "People on this team sometimes reject others for being different.",
+     "t": "People on this team sometimes reject others for being different.",
+     "rev": true
+    },
+    {
+     "id": "ps4",
+     "dim": "",
+     "s": "It is safe to take a risk on this team.",
+     "t": "It is safe to take a risk on this team."
+    },
+    {
+     "id": "ps5",
+     "dim": "",
+     "s": "It is difficult to ask other members of this team for help.",
+     "t": "It is difficult to ask other members of this team for help.",
+     "rev": true
+    },
+    {
+     "id": "ps6",
+     "dim": "",
+     "s": "No one on this team would deliberately act in a way that undermines my efforts.",
+     "t": "No one on this team would deliberately act in a way that undermines my efforts."
+    },
+    {
+     "id": "ps7",
+     "dim": "",
+     "s": "Working with members of this team, my unique skills and talents are valued and utilized.",
+     "t": "Working with members of this team, my unique skills and talents are valued and utilized."
+    }
+   ],
+   "stat": {
+    "big": "47%",
+    "text": "of leaders cite time pressure as a primary challenge in creating a psychologically safe work environment.",
+    "src": "McKinsey, The State of Organizations 2026"
+   },
+   "reflect": [
+    "How do you react in the first five seconds when someone brings you bad news?",
+    "When did you last say 'I don't know' to your team? What happened next?",
+    "Which barrier shows up most on your team: time pressure, fear of failure, hierarchy, or unclear expectations?"
+   ],
+   "practice": [
+    {
+     "title": "Thank the messenger",
+     "desc": "For one week, answer every problem raised with you with a thank-you before anything else.",
+     "time": "1 week"
+    },
+    {
+     "title": "'I don't know — what do you think?'",
+     "desc": "Say it out loud at least twice this week and genuinely follow the answer.",
+     "time": "This week"
+    },
+    {
+     "title": "Frame the work as learning",
+     "desc": "At the next project kickoff, name what's uncertain and say explicitly that you need everyone's input to get it right.",
+     "time": "Next kickoff"
+    }
+   ],
+   "team": [
+    {
+     "title": "Mistake & lesson share",
+     "desc": "Once a month, each person shares one mistake and what they learned. The leader goes first.",
+     "time": "15 min · monthly"
+    },
+    {
+     "title": "Pre-mortem",
+     "desc": "Before a launch, imagine it has failed. Everyone writes down why, then the team plans around the top risks.",
+     "time": "45 min · per project"
+    },
+    {
+     "title": "Expectations charter",
+     "desc": "Clarify roles, decision rights and what 'good' looks like. It directly targets the 'unclear expectations' barrier.",
+     "time": "60 min · once"
+    }
+   ],
+   "oneone": [
+    "What's something you've hesitated to raise with me?",
+    "When has it not felt safe to speak up here?",
+    "What would make it easier to take a risk on this team?",
+    "How do I react when you bring me problems?"
+   ],
+   "media": [
+    {
+     "type": "Book",
+     "title": "The Fearless Organization",
+     "by": "Amy Edmondson",
+     "url": "https://bookshop.org/search?keywords=The+Fearless+Organization+Amy+Edmondson"
+    },
+    {
+     "type": "Video",
+     "title": "Building a psychologically safe workplace",
+     "by": "Amy Edmondson · TEDx",
+     "url": "https://www.youtube.com/watch?v=LhoLuui9gX8"
+    },
+    {
+     "type": "Reading",
+     "title": "What Google Learned From Its Quest to Build the Perfect Team",
+     "by": "Charles Duhigg · New York Times Magazine, 2016",
+     "url": "https://www.nytimes.com/2016/02/28/magazine/what-google-learned-from-its-quest-to-build-the-perfect-team.html"
+    },
+    {
+     "type": "Reading",
+     "title": "Psychological safety and learning behavior in work teams",
+     "by": "Amy Edmondson · Administrative Science Quarterly, 1999",
+     "url": "https://www.jstor.org/stable/2666999"
+    }
+   ],
+   "coach": "Diagnose what's blocking safety on your team and plan your first moves.",
+   "what": "Psychological safety is a shared belief that the team is safe to take risks, admit mistakes, raise problems, and try new things. It can be one of the most important dynamics behind effective teams.",
+   "whatSrc": "Edmondson, 1999; Duhigg, 2016",
+   "why": "Leaders struggle to create it because of time pressure (47%), fear of failure or judgment (42%), hierarchical culture (38%), and unclear expectations (38%). The answer is 'fearless learning': leaders who learn openly and model curiosity.",
+   "whySrc": "McKinsey, 2026"
+  },
+  {
+   "id": "human",
+   "num": "06",
+   "name": "Human-Centric Leadership",
+   "short": "How you lead: listening, empathy, authenticity, vulnerability, humility, adaptability.",
+   "scale": "Adapted from Kluger & Itzchakov (2022), Liden et al. (2015), Neider & Schriesheim (2011), Owens et al. (2013) and Pulakos et al. (2000)",
+   "intro": "The everyday behaviors that make up how you lead. You get one combined score plus a score for each of the six behaviors.",
+   "subs": [
+    {
+     "key": "listening",
+     "name": "Active Listening",
+     "desc": "Giving full attention so people feel understood."
+    },
+    {
+     "key": "empathy",
+     "name": "Empathy & Caring",
+     "desc": "Caring about people's well-being, not just their output."
+    },
+    {
+     "key": "authenticity",
+     "name": "Authenticity",
+     "desc": "Saying what you mean and acting on your values."
+    },
+    {
+     "key": "vulnerability",
+     "name": "Vulnerability",
+     "desc": "Admitting what you don't know and sharing mistakes."
+    },
+    {
+     "key": "humility",
+     "name": "Humility",
+     "desc": "Seeking feedback and recognizing others' strengths."
+    },
+    {
+     "key": "adaptability",
+     "name": "Adaptability",
+     "desc": "Adjusting as things change and learning new ways of working."
+    }
+   ],
+   "items": [
+    {
+     "id": "h1",
+     "sub": "listening",
+     "s": "When someone talks to me, I give them my full attention.",
+     "t": "When I talk, my leader gives me their full attention.",
+     "dim": "Active Listening"
+    },
+    {
+     "id": "h2",
+     "sub": "listening",
+     "s": "I make sure people feel understood before I share my view.",
+     "t": "My leader makes me feel understood before sharing their view.",
+     "dim": "Active Listening"
+    },
+    {
+     "id": "h3",
+     "sub": "empathy",
+     "s": "I care about my team members' personal well-being.",
+     "t": "My leader cares about my personal well-being.",
+     "dim": "Empathy & Caring"
+    },
+    {
+     "id": "h4",
+     "sub": "empathy",
+     "s": "People on my team would feel comfortable coming to me with a personal problem.",
+     "t": "I would feel comfortable going to my leader with a personal problem.",
+     "dim": "Empathy & Caring"
+    },
+    {
+     "id": "h5",
+     "sub": "authenticity",
+     "s": "I say exactly what I mean, even when it's difficult.",
+     "t": "My leader says exactly what they mean.",
+     "dim": "Authenticity"
+    },
+    {
+     "id": "h6",
+     "sub": "authenticity",
+     "s": "My actions are consistent with the values I talk about.",
+     "t": "My leader's actions are consistent with the values they talk about.",
+     "dim": "Authenticity"
+    },
+    {
+     "id": "h7",
+     "sub": "vulnerability",
+     "s": "I admit it when I don't know how to do something.",
+     "t": "My leader admits it when they don't know how to do something.",
+     "dim": "Vulnerability"
+    },
+    {
+     "id": "h8",
+     "sub": "vulnerability",
+     "s": "I openly share my mistakes so others can learn from them.",
+     "t": "My leader openly shares their mistakes so others can learn from them.",
+     "dim": "Vulnerability"
+    },
+    {
+     "id": "h9",
+     "sub": "humility",
+     "s": "I actively seek feedback, even when it is critical.",
+     "t": "My leader actively seeks feedback, even when it is critical.",
+     "dim": "Humility"
+    },
+    {
+     "id": "h10",
+     "sub": "humility",
+     "s": "I notice and acknowledge other people's strengths.",
+     "t": "My leader notices and acknowledges other people's strengths.",
+     "dim": "Humility"
+    },
+    {
+     "id": "h11",
+     "sub": "adaptability",
+     "s": "I adjust my plans quickly when situations change or are unclear.",
+     "t": "My leader adjusts plans quickly when situations change or are unclear.",
+     "dim": "Adaptability"
+    },
+    {
+     "id": "h12",
+     "sub": "adaptability",
+     "s": "I learn new ways of working and new tools, including AI, when the work calls for it.",
+     "t": "My leader learns new ways of working and new tools, including AI, when the work calls for it.",
+     "dim": "Adaptability"
+    }
+   ],
+   "stat": {
+    "big": "56%",
+    "text": "of leaders report higher employee satisfaction and retention as a main benefit of human-centric leadership.",
+    "src": "McKinsey, The State of Organizations 2026"
+   },
+   "reflect": [
+    "Which of the six behaviors comes most naturally to you? Which do you drop under pressure?",
+    "Recall a leader who made you feel truly heard. What exactly did they do?",
+    "What's one imperfection you could acknowledge to your team that would make it easier for them to acknowledge theirs?"
+   ],
+   "practice": [
+    {
+     "sub": "Active Listening",
+     "title": "Loop back",
+     "desc": "In your next three conversations, summarize what you heard and ask 'Did I get that right?' before responding.",
+     "time": "3 conversations"
+    },
+    {
+     "sub": "Empathy & Caring",
+     "title": "Ask twice",
+     "desc": "Ask 'How are you?', then 'How are you really?' and make room for the answer.",
+     "time": "Daily · 1 week"
+    },
+    {
+     "sub": "Authenticity",
+     "title": "One honest view",
+     "desc": "Share a candid view in a meeting where you'd usually stay quiet, with care and context.",
+     "time": "This week"
+    },
+    {
+     "sub": "Vulnerability",
+     "title": "Share a lesson",
+     "desc": "Tell your team about a recent mistake and what you learned from it.",
+     "time": "Next team meeting"
+    },
+    {
+     "sub": "Humility",
+     "title": "One thing differently",
+     "desc": "Ask three people: 'What's one thing I could do differently?' Thank them and don't defend.",
+     "time": "This month"
+    },
+    {
+     "sub": "Adaptability",
+     "title": "Two-week experiment",
+     "desc": "Pilot one new way of working, such as an AI tool in a workflow. Debrief what you learned, whatever the result.",
+     "time": "2 weeks"
+    }
+   ],
+   "team": [
+    {
+     "title": "Listening triads",
+     "desc": "Groups of three rotate as speaker, listener and observer for five-minute rounds on a real work challenge.",
+     "time": "45 min · once"
+    },
+    {
+     "title": "Upward feedback ritual",
+     "desc": "Each quarter, the team gives the leader start / stop / continue feedback. The leader shares back what they'll change.",
+     "time": "30 min · quarterly"
+    },
+    {
+     "title": "Experiment retro",
+     "desc": "Monthly: what did we try, what did we learn, what do we keep? Celebrate useful failures.",
+     "time": "30 min · monthly"
+    }
+   ],
+   "oneone": [
+    "When do you feel most heard by me, and least?",
+    "What's one thing I could do differently as your leader?",
+    "How can I better support you when things get hard?",
+    "What change are we facing that we should talk about more openly?"
+   ],
+   "media": [
+    {
+     "type": "Book",
+     "title": "Dare to Lead",
+     "by": "Brené Brown",
+     "url": "https://bookshop.org/search?keywords=Dare+to+Lead+Bren%C3%A9+Brown"
+    },
+    {
+     "type": "Video",
+     "title": "The power of vulnerability",
+     "by": "Brené Brown · TED",
+     "url": "https://www.ted.com/talks/brene_brown_the_power_of_vulnerability"
+    },
+    {
+     "type": "Video",
+     "title": "5 ways to listen better",
+     "by": "Julian Treasure · TED",
+     "url": "https://www.ted.com/talks/julian_treasure_5_ways_to_listen_better"
+    },
+    {
+     "type": "Book",
+     "title": "Humble Inquiry",
+     "by": "Edgar Schein",
+     "url": "https://bookshop.org/search?keywords=Humble+Inquiry+Edgar+Schein"
+    },
+    {
+     "type": "Book",
+     "title": "Think Again",
+     "by": "Adam Grant",
+     "url": "https://bookshop.org/search?keywords=Think+Again+Adam+Grant"
+    }
+   ],
+   "coach": "Turn your weakest behavior into a 30-day practice plan with check-ins.",
+   "what": "Human-centric leadership is where Inside-Out Leadership becomes visible. It puts people, not just performance, at the center of how you lead, through humility, vulnerability, empathy, caring, deep listening and inclusivity. Command and control gives way to balancing confidence with vulnerability and professionalism with authenticity. It shows up in six everyday behaviors.",
+   "whatSrc": "McKinsey & Company, 2026, pp. 60–62",
+   "why": "Leaders who act authentically build trust, and relationships matter. Professionals with strong connections to their managers and coworkers report higher career satisfaction, commitment and job fit, and are less likely to leave. People who feel they can't bring their whole selves to work report much stronger intentions to leave: an average of 4.0, compared with 1.9 for those who can, on a five-point scale. Leaders also say the top results of human-centric practices are higher employee satisfaction and retention (56%) and stronger trust (56%).",
+   "whySrc": "Bolman & Deal, 2021; Roberts et al., 2019; McKinsey & Company, 2026"
+  }
+ ],
+ "sampleSelf": {
+  "self": 3.8,
+  "purpose": 4.2,
+  "inclusion": 3.9,
+  "paradox": 3.3,
+  "safety": 3.9,
+  "human": 4
+ },
+ "sampleTeamMeans": {
+  "self": 3.4,
+  "purpose": 3.9,
+  "inclusion": 3.2,
+  "paradox": 3.1,
+  "safety": 2.9,
+  "human": 3.3
+ },
+ "sampleTeamNames": [
+  "Priya S.",
+  "Marcus O.",
+  "Lena K.",
+  "Tomás R.",
+  "Aiko M.",
+  "Femi A."
+ ],
+ "sampleExampleLeader": "Jordan R. · VP Store Operations, EMEA",
+ "references": [
+  {
+   "name": "Course foundations",
+   "measure": "",
+   "deeper": [],
+   "sources": [
+    {
+     "a": "Roberts, L. M., Mayo, A. J., & Thomas, D. A. (Eds.). (2019). ",
+     "i": "Race, work, and leadership: New perspectives on the Black experience",
+     "b": ". Harvard Business Review Press."
+    },
+    {
+     "a": "Bolman, L. G., & Deal, T. E. (2021). ",
+     "i": "Reframing organizations: Artistry, choice, and leadership",
+     "b": " (7th ed.). Wiley Professional Development."
+    },
+    {
+     "a": "McKinsey & Company. (2026). ",
+     "i": "The state of organizations 2026",
+     "b": ". McKinsey & Company."
+    },
+    {
+     "a": "Meyer, E. (2014). ",
+     "i": "The culture map: Breaking through the boundaries of global business",
+     "b": ". PublicAffairs."
+    },
+    {
+     "a": "Thomas, D. C., & Inkson, K. (2022). ",
+     "i": "Cross-cultural management: An introduction",
+     "b": ". SAGE Publications."
+    }
+   ]
+  },
+  {
+   "name": "Self-Connection",
+   "measure": "Validated scale. Self-Connection Scale (Klussman et al., 2022) · 12 items. Leader version uses the published wording; the 360 version rewords each item for raters (e.g., \"My leader...\").",
+   "sources": [
+    {
+     "a": "Klussman, K., Curtin, N., Langer, J., & Nichols, A. L. (2022). The importance of awareness, acceptance, and alignment with the self: A framework for understanding self-connection. ",
+     "i": "Europe's Journal of Psychology, 18",
+     "b": "(1), 120–131."
+    }
+   ],
+   "deeper": [
+    {
+     "a": "Iyer, P. (2014). ",
+     "i": "The art of stillness",
+     "b": " [Video]. TED."
+    },
+    {
+     "a": "Kabat-Zinn, J. (1994). ",
+     "i": "Wherever you go, there you are",
+     "b": ". Hyperion."
+    },
+    {
+     "a": "Harris, D. (Host). ",
+     "i": "Ten percent happier",
+     "b": " [Audio podcast]."
+    }
+   ]
+  },
+  {
+   "name": "Purpose-Driven Leadership",
+   "measure": "Built from the literature. Adapted from Bailey et al. (2017) and Meynhardt et al. (2024). Vision items draw on Fry et al. (2005); moral core items on Aquino & Reed (2002). 360 items reworded for raters (\"My leader...\").",
+   "sources": [
+    {
+     "a": "Aquino, K., & Reed, A., II. (2002). The self-importance of moral identity. ",
+     "i": "Journal of Personality and Social Psychology, 83",
+     "b": "(6), 1423–1440."
+    },
+    {
+     "a": "Bailey, C., Shantz, A., Brione, P., Yarlagadda, R., & Zheltoukhova, K. (2017). ",
+     "i": "Purposeful leadership: What is it, what causes it, and does it matter?",
+     "b": " CIPD."
+    },
+    {
+     "a": "Craig, N., & Snook, S. (2014). From purpose to impact. ",
+     "i": "Harvard Business Review, 92",
+     "b": "(5), 104–111."
+    },
+    {
+     "a": "Fry, L. W., Vitucci, S., & Cedillo, M. (2005). Spiritual leadership and army transformation: Theory, measurement, and establishing a baseline. ",
+     "i": "The Leadership Quarterly, 16",
+     "b": "(5), 835–862."
+    },
+    {
+     "a": "Meynhardt, T., Steuber, J., & Feser, M. (2024). The Leipzig Leadership Model: Measuring leadership orientations. ",
+     "i": "Current Psychology, 43",
+     "b": "(10), 9005–9024. https://doi.org/10.1007/s12144-023-04873-x"
+    },
+    {
+     "a": "Ribeiro, M. F., Gomes da Costa, C., & Ramos, F. R. (2024). Exploring purpose-driven leadership: Theoretical foundations, mechanisms, and impacts in organizational context. ",
+     "i": "Administrative Sciences, 14",
+     "b": "(7), 148. https://doi.org/10.3390/admsci14070148"
+    }
+   ],
+   "deeper": [
+    {
+     "a": "Sinek, S. (2009). ",
+     "i": "How great leaders inspire action",
+     "b": " [Video]. TED."
+    },
+    {
+     "a": "Frankl, V. E. (2006). ",
+     "i": "Man's search for meaning",
+     "b": ". Beacon Press. (Original work published 1946)"
+    },
+    {
+     "a": "Grant, A. (Host). ",
+     "i": "WorkLife",
+     "b": " [Audio podcast]. TED Audio Collective."
+    }
+   ]
+  },
+  {
+   "name": "Cultural Inclusion",
+   "measure": "Adapted short form. Perceived Group Inclusion Scale (Jansen et al., 2014) + Climate for Inclusion (Nishii, 2013) · 7 items. 360 items reworded for raters (\"My leader...\").",
+   "sources": [
+    {
+     "a": "Jansen, W. S., Otten, S., van der Zee, K. I., & Jans, L. (2014). Inclusion: Conceptualization and measurement. ",
+     "i": "European Journal of Social Psychology, 44",
+     "b": "(4), 370–385."
+    },
+    {
+     "a": "Nishii, L. H. (2013). The benefits of climate for inclusion for gender-diverse groups. ",
+     "i": "Academy of Management Journal, 56",
+     "b": "(6), 1754–1774."
+    }
+   ],
+   "deeper": [
+    {
+     "a": "Myers, V. (2014). ",
+     "i": "How to overcome our biases? Walk boldly toward them",
+     "b": " [Video]. TED."
+    }
+   ]
+  },
+  {
+   "name": "Paradoxical Leadership",
+   "measure": "Adapted short form. Adapted from Zhang et al. (2015), as used in Chen et al. (2021) · 5 items. 360 items reworded for raters (\"My leader...\").",
+   "sources": [
+    {
+     "a": "Chen, S., Zhang, Y., Liang, L., & Shen, T. (2021). Does paradoxical leadership facilitate leaders' task performance? A perspective of self-regulation theory. ",
+     "i": "International Journal of Environmental Research and Public Health, 18",
+     "b": "(7), 3505. https://doi.org/10.3390/ijerph18073505"
+    },
+    {
+     "a": "Zhang, Y., Waldman, D. A., Han, Y.-L., & Li, X.-B. (2015). Paradoxical leader behaviors in people management: Antecedents and consequences. ",
+     "i": "Academy of Management Journal, 58",
+     "b": "(2), 538–566."
+    }
+   ],
+   "deeper": [
+    {
+     "a": "Smith, W. K., & Lewis, M. W. (2022). ",
+     "i": "Both/and thinking",
+     "b": ". Harvard Business Review Press."
+    },
+    {
+     "a": "Johnson, B. (1992). ",
+     "i": "Polarity management",
+     "b": ". HRD Press."
+    }
+   ]
+  },
+  {
+   "name": "Psychological Safety & Trust",
+   "measure": "Validated scale. Team Psychological Safety (Edmondson, 1999) · 7 items, published wording for both leader and 360 raters.",
+   "sources": [
+    {
+     "a": "Duhigg, C. (2016, February 25). What Google learned from its quest to build the perfect team. ",
+     "i": "The New York Times Magazine",
+     "b": "."
+    },
+    {
+     "a": "Edmondson, A. (1999). Psychological safety and learning behavior in work teams. ",
+     "i": "Administrative Science Quarterly, 44",
+     "b": "(2), 350–383. https://doi.org/10.2307/2666999"
+    }
+   ],
+   "deeper": [
+    {
+     "a": "Edmondson, A. C. (2018). ",
+     "i": "The fearless organization: Creating psychological safety in the workplace for learning, innovation, and growth",
+     "b": ". John Wiley & Sons."
+    },
+    {
+     "a": "TEDx Talks. (2014, May 4). ",
+     "i": "Building a psychologically safe workplace | Amy Edmondson | TEDxHGSE",
+     "b": " [Video]. YouTube. https://www.youtube.com/watch?v=LhoLuui9gX8"
+    }
+   ]
+  },
+  {
+   "name": "Human-Centric Leadership",
+   "measure": "Built from the literature. Adapted from Kluger & Itzchakov (2022), Liden et al. (2015), Neider & Schriesheim (2011), Owens et al. (2013) and Pulakos et al. (2000). Vulnerability items adapted from Owens et al. (2013). 360 items reworded for raters (\"My leader...\").",
+   "sources": [
+    {
+     "a": "Kluger, A. N., & Itzchakov, G. (2022). The power of listening at work. ",
+     "i": "Annual Review of Organizational Psychology and Organizational Behavior, 9",
+     "b": ", 121–146. https://doi.org/10.1146/annurev-orgpsych-012420-091013"
+    },
+    {
+     "a": "Liden, R. C., Wayne, S. J., Meuser, J. D., Hu, J., Wu, J., & Liao, C. (2015). Servant leadership: Validation of a short form of the SL-28. ",
+     "i": "The Leadership Quarterly, 26",
+     "b": "(2), 254–269."
+    },
+    {
+     "a": "Neider, L. L., & Schriesheim, C. A. (2011). The Authentic Leadership Inventory (ALI): Development and empirical tests. ",
+     "i": "The Leadership Quarterly, 22",
+     "b": "(6), 1146–1164."
+    },
+    {
+     "a": "Owens, B. P., Johnson, M. D., & Mitchell, T. R. (2013). Expressed humility in organizations: Implications for performance, teams, and leadership. ",
+     "i": "Organization Science, 24",
+     "b": "(5), 1517–1538."
+    },
+    {
+     "a": "Pulakos, E. D., Arad, S., Donovan, M. A., & Plamondon, K. E. (2000). Adaptability in the workplace: Development of a taxonomy of adaptive performance. ",
+     "i": "Journal of Applied Psychology, 85",
+     "b": "(4), 612–624."
+    }
+   ],
+   "deeper": [
+    {
+     "a": "Brown, B. (2018). ",
+     "i": "Dare to lead",
+     "b": ". Random House."
+    },
+    {
+     "a": "Brown, B. (2010). ",
+     "i": "The power of vulnerability",
+     "b": " [Video]. TED."
+    },
+    {
+     "a": "Treasure, J. (2011). ",
+     "i": "5 ways to listen better",
+     "b": " [Video]. TED."
+    },
+    {
+     "a": "Schein, E. H. (2013). ",
+     "i": "Humble inquiry: The gentle art of asking instead of telling",
+     "b": ". Berrett-Koehler Publishers."
+    },
+    {
+     "a": "Grant, A. (2021). ",
+     "i": "Think again: The power of knowing what you don't know",
+     "b": ". Viking."
+    }
+   ]
+  },
+  {
+   "name": "Org health",
+   "measure": "",
+   "sources": [
+    {
+     "a": "Fleenor, J. W., Smither, J. W., Atwater, L. E., Braddy, P. W., & Sturm, R. E. (2010). Self–other rating agreement in leadership: A review. ",
+     "i": "The Leadership Quarterly, 21",
+     "b": "(6), 1005–1034."
+    },
+    {
+     "a": "Luft, J., & Ingham, H. (1955). The Johari window, a graphic model of interpersonal awareness. ",
+     "i": "Proceedings of the Western Training Laboratory in Group Development",
+     "b": ". University of California, Los Angeles."
+    },
+    {
+     "a": "Schein, E. H., & Schein, P. A. (2017). ",
+     "i": "Organizational culture and leadership",
+     "b": " (5th ed.). Wiley."
+    }
+   ],
+   "deeper": []
+  }
+ ],
+ "org": {
+  "cohort": "Larkspur Leadership · 42 Leader Pilot",
+  "waves": [
+   {
+    "label": "Baseline · Mar 2026",
+    "leaders": 42,
+    "responses": 214,
+    "rituals": 6,
+    "skills": {
+     "self": {
+      "self": 3.9,
+      "team": 3.4,
+      "b": 23,
+      "a": 15,
+      "h": 4
+     },
+     "purpose": {
+      "self": 4.1,
+      "team": 3.7,
+      "b": 20,
+      "a": 17,
+      "h": 5
+     },
+     "inclusion": {
+      "self": 4,
+      "team": 3.3,
+      "b": 26,
+      "a": 13,
+      "h": 3
+     },
+     "paradox": {
+      "self": 3.5,
+      "team": 3.2,
+      "b": 18,
+      "a": 19,
+      "h": 5
+     },
+     "safety": {
+      "self": 4.1,
+      "team": 3.1,
+      "b": 30,
+      "a": 10,
+      "h": 2
+     },
+     "human": {
+      "self": 4,
+      "team": 3.4,
+      "b": 24,
+      "a": 15,
+      "h": 3
+     }
+    }
+   },
+   {
+    "label": "6 months · Sep 2026",
+    "leaders": 42,
+    "responses": 247,
+    "rituals": 29,
+    "skills": {
+     "self": {
+      "self": 4,
+      "team": 3.7,
+      "b": 17,
+      "a": 21,
+      "h": 4
+     },
+     "purpose": {
+      "self": 4.1,
+      "team": 3.9,
+      "b": 15,
+      "a": 22,
+      "h": 5
+     },
+     "inclusion": {
+      "self": 3.9,
+      "team": 3.5,
+      "b": 20,
+      "a": 18,
+      "h": 4
+     },
+     "paradox": {
+      "self": 3.6,
+      "team": 3.4,
+      "b": 14,
+      "a": 23,
+      "h": 5
+     },
+     "safety": {
+      "self": 4,
+      "team": 3.4,
+      "b": 23,
+      "a": 16,
+      "h": 3
+     },
+     "human": {
+      "self": 4,
+      "team": 3.6,
+      "b": 18,
+      "a": 20,
+      "h": 4
+     }
+    }
+   }
+  ]
+ },
+ "team": [
+  {
+   "id": "caylinn",
+   "name": "Caylinn Pannozzo",
+   "role": "Consultant",
+   "bio": "Caylinn Pannozzo is a clinician and agency leader who, with her husband, owns and operates All Together, an agency providing high-quality, ethical and individualized services to individuals and families. Her clinical work spans early intervention, in-home services for at-risk populations, residential treatment and outpatient mental health. She holds a bachelor’s degree in psychology from Le Moyne College and a master’s degree in clinical mental health counseling and rehabilitation counseling from the University of Southern Maine, and is pursuing a doctorate in Leadership Psychology with a concentration in Neuroscience at William James College. Caylinn is passionate about leadership development, organizational health and employee well-being, and helps build workplaces where people feel valued and empowered to grow.",
+   "src": "photos/team-caylinn-bw.jpg"
+  },
+  {
+   "id": "jon",
+   "name": "Jon Van Rader",
+   "role": "Consultant",
+   "bio": "Jon F. Van Rader Sr. is a senior clinical mental health counselor and executive leader with more than 20 years of experience across the behavioral health continuum. As President and CEO of New England Behavioral Health Services, he leads clinical teams, operations and community partnerships with a focus on ethical, culturally responsive, trauma-informed care. Jon is also an educator and clinical trainer who mentors emerging addiction professionals. A Licensed Alcohol and Drug Counselor I (LADC-I), he holds graduate degrees from Gordon-Conwell Theological Seminary and is pursuing a Doctor of Psychology at William James College.",
+   "src": "photos/team-jon-v3.jpg"
+  },
+  {
+   "id": "samantha",
+   "name": "Samantha Tripp",
+   "role": "Consultant & Coach",
+   "bio": "Samantha Tripp is a leadership development professional with over 20 years of experience teaching and leading others. She holds a Master’s Degree in Organizational Leadership from Gonzaga University, and is currently pursuing a doctorate in Leadership Psychology from William James College. Samantha believes in transformational, self-aware and authentic leadership in which leaders go first and model the behavior they want to see in those they lead. She creates fun experiences where learning is safe and helps leaders to realize the best versions of themselves while growing their skills in leading the business, their teams and themselves.",
+   "src": "photos/team-samantha-bw.jpg"
+  }
+ ],
+ "overview": {
+  "eyebrow": "Larkspur Leadership",
+  "headline1": "Lead others by first",
+  "headline2": "leading yourself.",
+  "intro": "",
+  "ctaHow": "See how it works ↓",
+  "ctaStart": "Start the assessment",
+  "ctaExample": "",
+  "metaA": "",
+  "howTitle": "How it works",
+  "steps": [
+   {
+    "title": "Take the assessment",
+    "desc": "The assessment covers six areas of growing as a leader from the inside out. It will take about 15 minutes to complete."
+   },
+   {
+    "title": "See where to start",
+    "desc": "Scores from the assessment will be ranked to show your top leadership skills and where you can start building. "
+   },
+   {
+    "title": "Build the skill",
+    "desc": "Over the next six months, you'll get personalized insights and tools like reflections, practices, team rituals, and coaching to help you grow your leadership from the inside out."
+   }
+  ],
+  "exEyebrow": "Meet Jordan, our example leader",
+  "exTitle": "Jordan starts with",
+  "exDesc": "Indigo is how Jordan sees themself. Teal is the team's view. Where the team sees it lower, that's where Jordan starts.",
+  "exLink": "Open the full example →",
+  "skillsTitle": "Six leadership skills to grow",
+  "skillsLink": "Browse all →",
+  "levelsTitle": "Built for every level",
+  "levels": [
+   {
+    "title": "You",
+    "desc": "Personalized results that meet you where you are to help you grow as a leader. "
+   },
+   {
+    "title": "Your team ",
+    "desc": "See how your team ranks you with anonymous 360 feedback."
+   },
+   {
+    "title": "Larkspur",
+    "desc": "IO & Co. combines anonymized results to track organizational progress every six months."
+   }
+  ]
+ },
+ "pages": {
+  "themes": {
+   "title": "Your Inside Out Leadership Skills",
+   "intro": "Here are your six leadership skills, in the order that will help you grow as a leader from the inside out. You'll build these over the next 6 months through learning more about each skill, and practicing them with yourself, your team and with your coach. ",
+   "howTitle": "How your 6 months work",
+   "howIntro": "You'll focus on one skill at a time. Each month opens on its start date, and later months stay locked until then, so you can give each skill your full attention. You can still read ahead whenever you're curious.",
+   "howSteps": [
+    {
+     "when": "Week 1",
+     "title": "Understand it",
+     "text": "Read what the skill is and why it matters. Answer the reflection prompts in your journal and pick one practice to start with."
+    },
+    {
+     "when": "Weeks 2–3",
+     "title": "Practice it",
+     "text": "Try the practices on your own and check them off as you go. Choose one team ritual to run, use the 1:1 questions, and explore the Learning library."
+    },
+    {
+     "when": "Week 4",
+     "title": "Reflect on it",
+     "text": "Look back at what changed for you and your team. Add anything you read, watched or listened to so you can see how far you've come."
+    },
+    {
+     "when": "End of month",
+     "title": "Check in with your coach",
+     "text": "Book a session to talk through what worked and what was hard, then get ready for the next skill when it opens."
+    }
+   ],
+   "howFooter": "After six months, your team gives 360 feedback again, so you can see how much you've grown."
+  },
+  "org": {
+   "title": "Larkspur's organizational health",
+   "intro": "Growing from the inside out is a commitment Larkspur has made as a whole organization, and we're proud to support it. This page brings together every leader's self-assessment and every team's 360 feedback, so you can see where what your leaders say matches what your teams experience, and celebrate your progress every six months.",
+   "kpi1": "Leaders in alignment",
+   "kpi1Note": "of your leader results where what leaders say and what their teams experience closely match",
+   "kpi2": "Average say-do gap",
+   "kpi2Note": "team rating minus leader self-rating, per statement",
+   "kpi3": "Blind spots",
+   "kpi3Note": "of your leader results where teams' experience falls short of what leaders say",
+   "kpi4": "Team responses",
+   "scheinTitle": "Espoused Values vs. Lived Experience",
+   "scheinText": "What an organization says it does can often look different from what it actually does. Here, you can see the difference between Larkspur's espoused values and your teams' lived experience. Closing that gap is how your culture changes from the inside out.",
+   "scheinSource": "Source: Schein & Schein, 2017",
+   "lvl1": "Artifacts",
+   "lvl2": "Espoused values",
+   "lvl3": "Lived experience",
+   "gapTitle": "Espoused values vs. lived experience, by skill",
+   "gapText": "Average rating per statement, out of 5. The further apart the dots, the bigger the gap between what your leaders say they do and what your teams actually experience.",
+   "legSelf": "Espoused values (leader self-rating)",
+   "legTeam": "Lived experience (team 360)",
+   "alignTitle": "How many of your leaders see themselves the way their teams do?",
+   "alignText": "Share of your leaders in each group, by skill. Aligned means leaders and their teams see things about the same.",
+   "legBlind": "Blind spot (team lower)",
+   "legAligned": "Aligned",
+   "legHidden": "Hidden strength (team higher)",
+   "privacy": "To protect everyone's trust, results appear only when at least five leaders and three team members per leader have responded. No one at Larkspur is ever individually identified.",
+   "lvl1Unit": "team experiences",
+   "lvl1Meaning": "What you can see.",
+   "lvl2Unit": "average leader self-rating",
+   "lvl2Meaning": "What your leaders say they do.",
+   "lvl3Unit": "average team rating",
+   "lvl3Meaning": "What your teams actually experience.",
+   "bsTitle": "Blind spots",
+   "bsText": "A blind spot is where a leader sees themselves more positively than their team does. It isn't a failure; it's information your whole organization can learn from. Becoming aware of blind spots is the first step to closing them.",
+   "bs1": "Since baseline",
+   "bs1Meaning": "How your blind spots have moved.",
+   "bs1Unit": "fewer blind spots",
+   "bs2": "Biggest blind spot",
+   "bs2Meaning": "Where your leaders have the most room to grow together.",
+   "bs2Unit": "of your leaders in",
+   "bs3": "Hidden strengths",
+   "bs3Meaning": "Where teams see more in their leaders than leaders see in themselves.",
+   "bs3Unit": "of your leader results",
+   "bs1UnitUp": "more blind spots",
+   "bs1UnitFirst": "this is the first round",
+   "bsSource": "Sources: Luft & Ingham, 1955; Fleenor et al., 2010",
+   "lvl1Text": "teams running a team ritual. What you can see.",
+   "lvl2Text": "average leader self-rating. What leaders say they do.",
+   "lvl3Text": "average team rating. What teams actually experience."
+  }
+ },
+ "present": [
+  {
+   "item": "1 · Who we are",
+   "view": "people",
+   "title": "IO & Co.",
+   "points": "Caylinn Pannozzo, Consultant\nJon Van Rader, Consultant\nSamantha Tripp, Consultant & Coach\nWe help organizations grow leaders from the inside out."
+  },
+  {
+   "item": "2 · The issue",
+   "view": "",
+   "title": "The say-do gap",
+   "points": "Leaders often believe they live their values, while their teams experience something different.\nMcKinsey calls for leaders who lead from the inside out: self-awareness, purpose and human-centric behavior (McKinsey & Company, 2026, pp. 59–62).\nOur client, Larkspur: 38,000 people in 14 countries, committed to closing that gap."
+  },
+  {
+   "item": "3 · The toolkit",
+   "view": "home",
+   "title": "The Inside-Out Leadership Toolkit",
+   "points": "One place for leaders to assess, plan and grow.\nSix skills: Self-Connection, Purpose-Driven Leadership, Cultural Inclusion, Paradoxical Leadership, Psychological Safety & Trust, Human-Centric Leadership."
+  },
+  {
+   "item": "3 · The toolkit",
+   "view": "assess",
+   "title": "Step 1: Assess",
+   "points": "Leader self-assessment plus anonymous 360 feedback from their team.\nSkill names stay hidden, so answers stay honest.\nStatements come from published research: validated scales, adapted short forms, and items built from the literature."
+  },
+  {
+   "item": "3 · The toolkit",
+   "view": "results",
+   "title": "Step 2: See where to start",
+   "points": "Celebrate the top strength first.\nThe skill to build first is the biggest gap or the most room to grow.\nEvery skill shows how the leader sees themselves next to how their team does."
+  },
+  {
+   "item": "3 · The toolkit",
+   "view": "themes",
+   "title": "Step 3: Grow, one skill a month",
+   "points": "A 6-month plan, starting with the most room to grow.\nEach month: understand it, practice it, reflect on it, check in with a coach.\nLater months open on their start date, so the focus stays on one skill."
+  },
+  {
+   "item": "3 · The toolkit",
+   "view": "theme:safety",
+   "title": "Inside a skill",
+   "points": "What it is, why it matters, and how to build it.\nPractices on your own, rituals with your team, and coaching.\nA learning library that shows how far you've come."
+  },
+  {
+   "item": "4 · Context",
+   "view": "",
+   "title": "Implementation context",
+   "points": "Stakeholders: executive sponsors, leaders, their teams, HR and L&D, coaches, and IO & Co.\nTimeline: launch with a baseline 360, six monthly skills, re-assess at six months, then scale beyond the 42-leader pilot.\nCulture: across 14 countries, norms for hierarchy and feedback differ (Meyer, 2014). We translate, adapt examples locally and protect rater anonymity."
+  },
+  {
+   "item": "5 · Why these interventions",
+   "view": "",
+   "title": "Grounded in theory",
+   "points": "Self-awareness and authenticity are the foundation of leading others (Bolman & Deal, 2021; McKinsey & Company, 2026).\nPurpose motivates people and aligns them to shared goals (Thomas & Inkson, 2022; Meyer, 2014).\nAuthenticity and strong relationships drive commitment and retention (Roberts et al., 2019).\nComparing espoused values with lived experience reveals culture (Schein & Schein, 2017), and 360 feedback surfaces blind spots (Luft & Ingham, 1955)."
+  },
+  {
+   "item": "6 · Sustainability",
+   "view": "",
+   "title": "Making it last",
+   "points": "Repeating 6-month cycles: assess, grow, re-assess.\nTeam rituals become visible habits that shift culture over time.\nMonthly coach check-ins keep momentum.\nLeaders role-model the behaviors, and results stay developmental: they inform coaching and learning, never performance ratings."
+  },
+  {
+   "item": "7 · Measuring success",
+   "view": "org",
+   "title": "How we measure success",
+   "points": "More leaders in alignment, fewer blind spots.\nParticipation through team 360 responses.\nSkill-level gaps closing round over round.\nLonger term: engagement and retention."
+  },
+  {
+   "item": "7 · Measuring success",
+   "view": "",
+   "title": "Limits and assumptions",
+   "points": "360 ratings are perceptions, shaped by bias and cultural response styles.\nMeasurement draws on three kinds of scales: validated scales (e.g., Self-Connection, Psychological Safety), adapted short forms (Cultural Inclusion, Paradoxical Leadership), and scales we built from the literature (Purpose-Driven, Human-Centric).\nThe 360 items were reworded from \"I\" to \"My leader...\" for raters (all scales except Psychological Safety, which already asks about the team), and the full assessment has not been validated as a whole.\nAll scales use a 5-point response scale for consistency, including the SCS and Edmondson scales, which were originally 7-point.\nPsychological safety describes the team's climate; we assume the leader shapes it.\nA blind spot is a team rating 0.3 points or more below the leader's own; that cutoff is our design choice.\nHonest feedback needs psychological safety first.\nSmall teams strain anonymity, so the team view only unlocks after three responses, and six months of change doesn't prove causation.\nThe Org health data shown here is illustrative."
+  },
+  {
+   "item": "Thank you",
+   "view": "",
+   "title": "Thank you",
+   "points": "Questions?"
+  }
+ ]
+}
