@@ -207,7 +207,7 @@ function CoachTab({ D, T, actions }) {
     <div className="card grid" style={{ borderRadius: 30, padding: 36, '--min': '300px', '--gap': '32px', alignItems: 'center' }}>
       <div style={{ display: 'grid', gridTemplateColumns: '110px minmax(0,1fr)', gap: 20, alignItems: 'center' }}>
         <div style={{ width: 110, height: 110, borderRadius: '50%', overflow: 'hidden', background: 'var(--lav-tint)' }}>
-          <Photo circle src="/photos/coach-samantha-2.jpg" alt={D.coach.name} />
+          <Photo circle src="photos/coach-samantha-2.jpg" alt={D.coach.name} />
         </div>
         <div>
           <div style={{ fontSize: 14, fontWeight: 700, color: 'var(--lav-ink)', marginBottom: 6 }}>Suggested coaching focus</div>

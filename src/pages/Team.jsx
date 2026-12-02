@@ -11,7 +11,7 @@ export default function Team({ D }) {
         {(D.team || []).map((m, i) => (
           <article key={m.id} className="card" style={{ padding: 0, overflow: 'hidden', display: 'flex', flexDirection: 'column' }}>
             <div style={{ width: 170, height: 170, margin: '28px 28px 0', borderRadius: '50%', overflow: 'hidden', background: TEAM_BG[i % 3] }}>
-              <Photo circle slot={`team-${m.id}`} src={m.src ? '/' + m.src : ''} alt={`Photo of ${m.name}`} />
+              <Photo circle slot={`team-${m.id}`} src={m.src || ''} alt={`Photo of ${m.name}`} />
             </div>
             <div className="stack" style={{ padding: '20px 28px 30px', '--gap': '10px' }}>
               <h2 className="h-2">{m.name}</h2>

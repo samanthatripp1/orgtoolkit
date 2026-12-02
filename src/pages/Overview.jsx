@@ -2,9 +2,9 @@ import Photo from '../components/Photo';
 import { Button, Pill } from '../components/ui';
 
 const STEPS = [
-  { tone: 'teal', photo: '/photos/step-1.png', alt: 'Someone reflecting quietly' },
-  { tone: 'peach', photo: '/photos/step-2.png', alt: 'Reviewing results together' },
-  { tone: 'lav', photo: '/photos/step-3.png', alt: 'A coaching conversation' },
+  { tone: 'teal', photo: 'photos/step-1.png', alt: 'Someone reflecting quietly' },
+  { tone: 'peach', photo: 'photos/step-2.png', alt: 'Reviewing results together' },
+  { tone: 'lav', photo: 'photos/step-3.png', alt: 'A coaching conversation' },
 ];
 const LEVEL_TONES = [
   ['card--teal', 'var(--teal-deep)'],
@@ -20,7 +20,7 @@ export default function Overview({ D, go }) {
     <main className="page page--home">
       <section className="hero">
         <div className="hero__photo">
-          <Photo slot="hero-photo" src="/photos/skill-inclusion.png" alt="A team celebrating together" />
+          <Photo slot="hero-photo" src="photos/skill-inclusion.png" alt="A team celebrating together" />
         </div>
         <div className="hero__panel-wrap">
           <div className="hero__panel">

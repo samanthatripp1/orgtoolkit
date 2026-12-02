@@ -12,13 +12,14 @@ function loadSaved() {
 
 const VIEWS = ['home', 'assess', 'results', 'themes', 'theme', 'coach', 'org', 'people', 'refs'];
 
+// Plain "#name" hashes, e.g. #results or #skill-safety.
 function parseHash() {
-  const [view, themeId] = (window.location.hash || '').replace(/^#\/?/, '').split('/');
-  if (view === 'theme' && themeId) return { view: 'theme', themeId };
-  return VIEWS.includes(view) ? { view } : { view: 'home' };
+  const h = (window.location.hash || '').replace(/^#/, '');
+  if (h.startsWith('skill-')) return { view: 'theme', themeId: h.slice(6) };
+  return VIEWS.includes(h) ? { view: h } : { view: 'home' };
 }
 
-const toHash = (view, themeId) => (view === 'theme' ? `#/theme/${themeId}` : view === 'home' ? '#/' : `#/${view}`);
+const toHash = (view, themeId) => (view === 'theme' ? `#skill-${themeId}` : view === 'home' ? '' : `#${view}`);
 
 /**
  * App state with class-style merging (`set({ ... })` or `set(s => ({ ... }))`).
@@ -74,12 +75,18 @@ export function useToolkit() {
   // Keep the address bar in step with the current page, and follow back/forward.
   useEffect(() => {
     const h = toHash(st.view, st.themeId);
-    if (window.location.hash !== h && !(h === '#/' && !window.location.hash)) window.history.pushState(null, '', h);
+    if ((window.location.hash || '') !== h) {
+      window.location.hash = h;
+    }
   }, [st.view, st.themeId]);
   useEffect(() => {
-    const onPop = () => set(parseHash());
-    window.addEventListener('popstate', onPop);
-    return () => window.removeEventListener('popstate', onPop);
+    const onHash = () => set(parseHash());
+    window.addEventListener('hashchange', onHash);
+    window.addEventListener('popstate', onHash);
+    return () => {
+      window.removeEventListener('hashchange', onHash);
+      window.removeEventListener('popstate', onHash);
+    };
   }, [set]);
 
   useEffect(() => {
