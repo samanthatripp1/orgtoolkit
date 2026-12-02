@@ -1,4 +1,4 @@
-# Inside-Out Leadership Toolkit
+# Inside Out Leadership Toolkit
 
 A leadership self-assessment and 6-month growth plan, prepared by IO & Co. for Larkspur Provisions.
 

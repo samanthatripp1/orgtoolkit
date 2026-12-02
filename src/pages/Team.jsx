@@ -6,7 +6,7 @@ export default function Team({ D }) {
   return (
     <main className="page">
       <h1 className="h-display" style={{ marginBottom: 12 }}>Meet the team</h1>
-      <p className="lead" style={{ maxWidth: '40em', marginBottom: 32 }}>The IO &amp; Co. team behind the Inside-Out Leadership Toolkit.</p>
+      <p className="lead" style={{ maxWidth: '40em', marginBottom: 32 }}>The IO &amp; Co. team behind the Inside Out Leadership Toolkit.</p>
       <div className="grid" style={{ '--min': '300px', '--gap': '24px' }}>
         {(D.team || []).map((m, i) => (
           <article key={m.id} className="card" style={{ padding: 0, overflow: 'hidden', display: 'flex', flexDirection: 'column' }}>

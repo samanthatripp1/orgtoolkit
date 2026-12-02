@@ -1,4 +1,4 @@
-// Scoring, sample data and the 6-month plan for the Inside-Out Leadership Toolkit.
+// Scoring, sample data and the 6-month plan for the Inside Out Leadership Toolkit.
 
 /** Seeded PRNG (mulberry32), so sample answers are stable between renders. */
 function rng(seed) {
